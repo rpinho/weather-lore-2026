@@ -1,5 +1,7 @@
 # Do old weather sayings hold up? Eight European sayings on up to 250 years of daily records, with the Julian-calendar twist
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25134257.svg)](https://doi.org/10.5281/zenodo.25134257)
+
 Status: **candidate result, not peer-reviewed.** One blind AI referee round: ACCEPT_WITH_EDITS, nothing fatal; it re-implemented the tests independently and matched every primary number. The edits are applied here ([referee/round1.md](referee/round1.md)).
 
 ![Each saying's date against every other date of the year](figures/lore_calendar.png)
