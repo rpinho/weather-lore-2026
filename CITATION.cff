@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Do old weather sayings hold up? Eight European sayings on up to 250 years of daily records, with the Julian-calendar twist"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/weather-lore-2026"
+date-released: 2026-12-12

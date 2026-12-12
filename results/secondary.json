@@ -1,0 +1,1292 @@
+{
+ "period_pre1900": {
+  "temp_series": [
+   "T1_HadCET",
+   "T2_Klementinum",
+   "T3_Stockholm",
+   "T4_Milan"
+  ],
+  "rain_series": [
+   "P2_Klementinum",
+   "P3_Stockholm",
+   "P4_Milan"
+  ],
+  "rows": {
+   "A1_IceSaints_G": {
+    "Z": 0.902,
+    "hit": 0.513,
+    "p": 0.1061,
+    "q": 0.3783,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A1_IceSaints_J": {
+    "Z": -0.412,
+    "hit": 0.476,
+    "p": 0.7297,
+    "q": 0.9121,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A2_Schafskaelte_G": {
+    "Z": -0.236,
+    "hit": 0.496,
+    "p": 0.6317,
+    "q": 0.9121,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A2_Schafskaelte_J": {
+    "Z": 0.85,
+    "hit": 0.52,
+    "p": 0.1122,
+    "q": 0.3783,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A3_Altweibersommer_G": {
+    "Z": -0.234,
+    "hit": 0.51,
+    "p": 0.6094,
+    "q": 0.9121,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A3_Altweibersommer_J": {
+    "Z": 0.957,
+    "hit": 0.565,
+    "p": 0.1261,
+    "q": 0.3783,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A4_Weihnachtstauwetter_G": {
+    "Z": 0.304,
+    "hit": 0.514,
+    "p": 0.3482,
+    "q": 0.653,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A4_Weihnachtstauwetter_J": {
+    "Z": -1.459,
+    "hit": 0.451,
+    "p": 0.9784,
+    "q": 0.9784,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1_Siebenschlaefer_G": {
+    "Z": 2.855,
+    "hit": 0.581,
+    "p": 0.6767,
+    "q": 0.9121,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1_Siebenschlaefer_J": {
+    "Z": 3.992,
+    "hit": 0.645,
+    "p": 0.1963,
+    "q": 0.448,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B2_StSwithin_G": {
+    "Z": 0.064,
+    "hit": 0.448,
+    "p": 0.7915,
+    "q": 0.9133,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B2_StSwithin_J": {
+    "Z": 1.055,
+    "hit": 0.557,
+    "p": 0.2091,
+    "q": 0.448,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B3_Medardus_G": {
+    "Z": -0.492,
+    "hit": 0.389,
+    "p": 0.9586,
+    "q": 0.9784,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B3_Medardus_J": {
+    "Z": 1.575,
+    "hit": 0.631,
+    "p": 0.0443,
+    "q": 0.3322,
+    "verdict": "NOT SUPPORTED"
+   },
+   "C_Buchan_G": {
+    "Z": 0.685,
+    "hit": 0.512,
+    "p": 0.0011,
+    "q": 0.0169,
+    "verdict": "REAL BUT WEAK"
+   },
+   "C_Buchan_J": {
+    "Z": -0.13,
+    "hit": 0.493,
+    "p": 0.7141,
+    "q": null,
+    "verdict": "NEGATIVE CONTROL"
+   }
+  }
+ },
+ "period_1900_1960": {
+  "temp_series": [
+   "T1_HadCET",
+   "T2_Klementinum",
+   "T3_Stockholm",
+   "T4_Milan"
+  ],
+  "rain_series": [
+   "P1_EWP",
+   "P2_Klementinum",
+   "P3_Stockholm",
+   "P4_Milan"
+  ],
+  "rows": {
+   "A1_IceSaints_G": {
+    "Z": -0.957,
+    "hit": 0.467,
+    "p": 0.938,
+    "q": 0.938,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A1_IceSaints_J": {
+    "Z": -0.034,
+    "hit": 0.496,
+    "p": 0.5366,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A2_Schafskaelte_G": {
+    "Z": 0.188,
+    "hit": 0.533,
+    "p": 0.3797,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A2_Schafskaelte_J": {
+    "Z": -0.317,
+    "hit": 0.52,
+    "p": 0.6842,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A3_Altweibersommer_G": {
+    "Z": -0.105,
+    "hit": 0.492,
+    "p": 0.5672,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A3_Altweibersommer_J": {
+    "Z": 0.01,
+    "hit": 0.484,
+    "p": 0.4873,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A4_Weihnachtstauwetter_G": {
+    "Z": -0.01,
+    "hit": 0.533,
+    "p": 0.5019,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A4_Weihnachtstauwetter_J": {
+    "Z": 0.78,
+    "hit": 0.583,
+    "p": 0.1115,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1_Siebenschlaefer_G": {
+    "Z": 2.027,
+    "hit": 0.59,
+    "p": 0.4876,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1_Siebenschlaefer_J": {
+    "Z": 1.781,
+    "hit": 0.541,
+    "p": 0.5708,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B2_StSwithin_G": {
+    "Z": 1.085,
+    "hit": 0.498,
+    "p": 0.1917,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B2_StSwithin_J": {
+    "Z": 0.353,
+    "hit": 0.453,
+    "p": 0.664,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B3_Medardus_G": {
+    "Z": 1.019,
+    "hit": 0.561,
+    "p": 0.2287,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B3_Medardus_J": {
+    "Z": 0.343,
+    "hit": 0.472,
+    "p": 0.6835,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "C_Buchan_G": {
+    "Z": -0.019,
+    "hit": 0.494,
+    "p": 0.5192,
+    "q": 0.733,
+    "verdict": "NOT SUPPORTED"
+   },
+   "C_Buchan_J": {
+    "Z": 0.01,
+    "hit": 0.506,
+    "p": 0.4783,
+    "q": null,
+    "verdict": "NEGATIVE CONTROL"
+   }
+  }
+ },
+ "period_1961_2025": {
+  "temp_series": [
+   "T1_HadCET",
+   "T2_Klementinum",
+   "T3_Stockholm",
+   "T4_Milan"
+  ],
+  "rain_series": [
+   "P1_EWP",
+   "P2_Klementinum",
+   "P3_Stockholm",
+   "P4_Milan"
+  ],
+  "rows": {
+   "A1_IceSaints_G": {
+    "Z": -0.621,
+    "hit": 0.463,
+    "p": 0.8041,
+    "q": 0.9053,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A1_IceSaints_J": {
+    "Z": 0.37,
+    "hit": 0.546,
+    "p": 0.3051,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A2_Schafskaelte_G": {
+    "Z": 0.035,
+    "hit": 0.504,
+    "p": 0.476,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A2_Schafskaelte_J": {
+    "Z": 0.107,
+    "hit": 0.483,
+    "p": 0.4401,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A3_Altweibersommer_G": {
+    "Z": -0.275,
+    "hit": 0.519,
+    "p": 0.6414,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A3_Altweibersommer_J": {
+    "Z": 1.813,
+    "hit": 0.577,
+    "p": 0.0054,
+    "q": 0.0814,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A4_Weihnachtstauwetter_G": {
+    "Z": 0.378,
+    "hit": 0.53,
+    "p": 0.3088,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "A4_Weihnachtstauwetter_J": {
+    "Z": -1.065,
+    "hit": 0.456,
+    "p": 0.9296,
+    "q": 0.9296,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1_Siebenschlaefer_G": {
+    "Z": 2.396,
+    "hit": 0.554,
+    "p": 0.3302,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B1_Siebenschlaefer_J": {
+    "Z": 2.733,
+    "hit": 0.643,
+    "p": 0.1959,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B2_StSwithin_G": {
+    "Z": 0.43,
+    "hit": 0.588,
+    "p": 0.6417,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B2_StSwithin_J": {
+    "Z": 0.488,
+    "hit": 0.536,
+    "p": 0.5983,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B3_Medardus_G": {
+    "Z": 0.069,
+    "hit": 0.464,
+    "p": 0.845,
+    "q": 0.9053,
+    "verdict": "NOT SUPPORTED"
+   },
+   "B3_Medardus_J": {
+    "Z": 0.601,
+    "hit": 0.465,
+    "p": 0.5147,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "C_Buchan_G": {
+    "Z": -0.064,
+    "hit": 0.499,
+    "p": 0.6038,
+    "q": 0.8021,
+    "verdict": "NOT SUPPORTED"
+   },
+   "C_Buchan_J": {
+    "Z": -0.04,
+    "hit": 0.506,
+    "p": 0.5456,
+    "q": null,
+    "verdict": "NEGATIVE CONTROL"
+   }
+  }
+ },
+ "uppsala_for_stockholm": {
+  "A1_IceSaints_G": {
+   "Z": -0.514,
+   "hit": 0.48,
+   "p": 0.7391,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A1_IceSaints_J": {
+   "Z": -0.153,
+   "hit": 0.495,
+   "p": 0.594,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_G": {
+   "Z": 0.044,
+   "hit": 0.502,
+   "p": 0.4728,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.255,
+   "hit": 0.507,
+   "p": 0.3583,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_G": {
+   "Z": -0.338,
+   "hit": 0.502,
+   "p": 0.6464,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 1.439,
+   "hit": 0.551,
+   "p": 0.0558,
+   "q": 0.4184,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_G": {
+   "Z": 0.216,
+   "hit": 0.518,
+   "p": 0.4032,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -1.013,
+   "hit": 0.486,
+   "p": 0.8962,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_G": {
+   "Z": 3.986,
+   "hit": 0.583,
+   "p": 0.532,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 4.693,
+   "hit": 0.608,
+   "p": 0.3003,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_G": {
+   "Z": 1.284,
+   "hit": 0.522,
+   "p": 0.3656,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 0.468,
+   "hit": 0.486,
+   "p": 0.8508,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_G": {
+   "Z": 0.732,
+   "hit": 0.448,
+   "p": 0.7365,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 0.424,
+   "hit": 0.475,
+   "p": 0.8716,
+   "q": 0.8962,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_G": {
+   "Z": 0.423,
+   "hit": 0.506,
+   "p": 0.0428,
+   "q": 0.4184,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.14,
+   "hit": 0.497,
+   "p": 0.6969,
+   "q": null,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "shift_8": {
+  "A1_IceSaints_J": {
+   "Z": 0.202,
+   "p": 0.4063,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.968,
+   "p": 0.0939,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 1.392,
+   "p": 0.0612,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -0.981,
+   "p": 0.8917,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.328,
+   "p": 0.2436,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 1.019,
+   "p": 0.5275,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 1.021,
+   "p": 0.5263,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.117,
+   "p": 0.6703,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "shift_9": {
+  "A1_IceSaints_J": {
+   "Z": -0.008,
+   "p": 0.5166,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.654,
+   "p": 0.1862,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 1.561,
+   "p": 0.0417,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -1.097,
+   "p": 0.9159,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.33,
+   "p": 0.2415,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 0.321,
+   "p": 0.8937,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 1.545,
+   "p": 0.2016,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.117,
+   "p": 0.6703,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "shift_10": {
+  "A1_IceSaints_J": {
+   "Z": -0.128,
+   "p": 0.5807,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.487,
+   "p": 0.2517,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 1.526,
+   "p": 0.0453,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -1.15,
+   "p": 0.9256,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.317,
+   "p": 0.2431,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 0.672,
+   "p": 0.7429,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 1.443,
+   "p": 0.2545,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.117,
+   "p": 0.6703,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "shift_11": {
+  "A1_IceSaints_J": {
+   "Z": -0.055,
+   "p": 0.5439,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.244,
+   "p": 0.3619,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 1.231,
+   "p": 0.0862,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -1.138,
+   "p": 0.9234,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.334,
+   "p": 0.2379,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 0.752,
+   "p": 0.6976,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 0.816,
+   "p": 0.6597,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.117,
+   "p": 0.6703,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "shift_12": {
+  "A1_IceSaints_J": {
+   "Z": -0.142,
+   "p": 0.5894,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.233,
+   "p": 0.3655,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 0.814,
+   "p": 0.1833,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -1.014,
+   "p": 0.8992,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.272,
+   "p": 0.2518,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 1.114,
+   "p": 0.4625,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 0.862,
+   "p": 0.6285,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.117,
+   "p": 0.6703,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "shift_13": {
+  "A1_IceSaints_J": {
+   "Z": 0.153,
+   "p": 0.4343,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.057,
+   "p": 0.4516,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 0.598,
+   "p": 0.2534,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -0.847,
+   "p": 0.8584,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.403,
+   "p": 0.2196,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 1.09,
+   "p": 0.4774,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 0.894,
+   "p": 0.6081,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.117,
+   "p": 0.6703,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "flank_7": {
+  "A1_IceSaints_G": {
+   "Z": -0.139,
+   "hit": 0.484,
+   "p": 0.5706,
+   "q": 0.8558,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A1_IceSaints_J": {
+   "Z": -0.526,
+   "hit": 0.492,
+   "p": 0.7893,
+   "q": 0.8926,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_G": {
+   "Z": 0.174,
+   "hit": 0.512,
+   "p": 0.3907,
+   "q": 0.8558,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.154,
+   "hit": 0.508,
+   "p": 0.4032,
+   "q": 0.8558,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_G": {
+   "Z": -0.443,
+   "hit": 0.514,
+   "p": 0.7026,
+   "q": 0.8782,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 1.358,
+   "hit": 0.533,
+   "p": 0.0504,
+   "q": 0.3779,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_G": {
+   "Z": 0.335,
+   "hit": 0.508,
+   "p": 0.3299,
+   "q": 0.8558,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -0.9,
+   "hit": 0.496,
+   "p": 0.8926,
+   "q": 0.8926,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_G": {
+   "Z": 4.524,
+   "hit": 0.581,
+   "p": 0.4844,
+   "q": 0.8558,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.317,
+   "hit": 0.616,
+   "p": 0.2431,
+   "q": 0.8558,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_G": {
+   "Z": 1.004,
+   "hit": 0.507,
+   "p": 0.5394,
+   "q": 0.8558,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 0.752,
+   "hit": 0.498,
+   "p": 0.6976,
+   "q": 0.8782,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_G": {
+   "Z": 0.469,
+   "hit": 0.454,
+   "p": 0.8559,
+   "q": 0.8926,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 1.443,
+   "hit": 0.548,
+   "p": 0.2545,
+   "q": 0.8558,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_G": {
+   "Z": 0.409,
+   "hit": 0.505,
+   "p": 0.0316,
+   "q": 0.3779,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.161,
+   "hit": 0.501,
+   "p": 0.7528,
+   "q": null,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "flank_15": {
+  "A1_IceSaints_G": {
+   "Z": -0.474,
+   "hit": 0.482,
+   "p": 0.6968,
+   "q": 0.8049,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A1_IceSaints_J": {
+   "Z": 0.059,
+   "hit": 0.492,
+   "p": 0.4886,
+   "q": 0.8049,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_G": {
+   "Z": -0.178,
+   "hit": 0.508,
+   "p": 0.5816,
+   "q": 0.8049,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 1.07,
+   "hit": 0.525,
+   "p": 0.0982,
+   "q": 0.4912,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_G": {
+   "Z": -0.307,
+   "hit": 0.496,
+   "p": 0.6221,
+   "q": 0.8049,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 1.416,
+   "hit": 0.547,
+   "p": 0.0764,
+   "q": 0.4912,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_G": {
+   "Z": 0.352,
+   "hit": 0.529,
+   "p": 0.3547,
+   "q": 0.8049,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -1.428,
+   "hit": 0.485,
+   "p": 0.9489,
+   "q": 0.9489,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_G": {
+   "Z": 4.524,
+   "hit": 0.581,
+   "p": 0.4844,
+   "q": 0.8049,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.317,
+   "hit": 0.616,
+   "p": 0.2431,
+   "q": 0.7635,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_G": {
+   "Z": 1.004,
+   "hit": 0.507,
+   "p": 0.5394,
+   "q": 0.8049,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 0.752,
+   "hit": 0.498,
+   "p": 0.6976,
+   "q": 0.8049,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_G": {
+   "Z": 0.469,
+   "hit": 0.454,
+   "p": 0.8559,
+   "q": 0.917,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 1.443,
+   "hit": 0.548,
+   "p": 0.2545,
+   "q": 0.7635,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_G": {
+   "Z": 0.46,
+   "hit": 0.505,
+   "p": 0.0376,
+   "q": 0.4912,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": 0.068,
+   "hit": 0.504,
+   "p": 0.3794,
+   "q": null,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "wet_0p1mm": {
+  "A1_IceSaints_G": {
+   "Z": -0.179,
+   "hit": 0.491,
+   "p": 0.5827,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A1_IceSaints_J": {
+   "Z": -0.128,
+   "hit": 0.498,
+   "p": 0.5807,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_G": {
+   "Z": -0.05,
+   "hit": 0.507,
+   "p": 0.5234,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A2_Schafskaelte_J": {
+   "Z": 0.487,
+   "hit": 0.513,
+   "p": 0.2517,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_G": {
+   "Z": -0.344,
+   "hit": 0.506,
+   "p": 0.6482,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A3_Altweibersommer_J": {
+   "Z": 1.526,
+   "hit": 0.548,
+   "p": 0.0453,
+   "q": 0.3396,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_G": {
+   "Z": 0.357,
+   "hit": 0.522,
+   "p": 0.3366,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "A4_Weihnachtstauwetter_J": {
+   "Z": -1.15,
+   "hit": 0.484,
+   "p": 0.9256,
+   "q": 0.9256,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_G": {
+   "Z": 4.524,
+   "hit": 0.581,
+   "p": 0.4844,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B1_Siebenschlaefer_J": {
+   "Z": 5.317,
+   "hit": 0.616,
+   "p": 0.2431,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_G": {
+   "Z": 1.658,
+   "hit": 0.503,
+   "p": 0.3395,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B2_StSwithin_J": {
+   "Z": 0.904,
+   "hit": 0.496,
+   "p": 0.8249,
+   "q": 0.8838,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_G": {
+   "Z": 1.259,
+   "hit": 0.477,
+   "p": 0.6364,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "B3_Medardus_J": {
+   "Z": 1.319,
+   "hit": 0.497,
+   "p": 0.5806,
+   "q": 0.7479,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_G": {
+   "Z": 0.46,
+   "hit": 0.505,
+   "p": 0.0278,
+   "q": 0.3396,
+   "verdict": "NOT SUPPORTED"
+  },
+  "C_Buchan_J": {
+   "Z": -0.117,
+   "hit": 0.499,
+   "p": 0.6703,
+   "q": null,
+   "verdict": "NEGATIVE CONTROL"
+  }
+ },
+ "same_season_null_B": {
+  "B1_Siebenschlaefer_G": 0.3849,
+  "B1_Siebenschlaefer_J": 0.1062,
+  "B2_StSwithin_G": 0.3915,
+  "B2_StSwithin_J": 0.6237,
+  "B3_Medardus_G": 0.7763,
+  "B3_Medardus_J": 0.1404
+ },
+ "persistence_year": {
+  "r_mean_all_dates": 0.2708508377073698,
+  "hit_mean_all_dates": 0.5859466160293912,
+  "r_G": 0.27567719733483464,
+  "r_J": 0.31902317750502307,
+  "hit_G": 0.5809410258371246,
+  "hit_J": 0.6156635923497611,
+  "rank_of_J_r_among_365": 122,
+  "hit_by_month": {
+   "1": 0.6085523848369429,
+   "2": 0.6380236303727377,
+   "3": 0.6071315172270596,
+   "4": 0.5525470696881843,
+   "5": 0.5687829243693631,
+   "6": 0.5688022172041949,
+   "7": 0.6077574859886491,
+   "8": 0.5960987783240836,
+   "9": 0.5556447880471004,
+   "10": 0.575726782686607,
+   "11": 0.5609354600322601,
+   "12": 0.5941532449201078
+  },
+  "r_by_month": {
+   "1": 0.3524488166869579,
+   "2": 0.4011871659506476,
+   "3": 0.3065772193607136,
+   "4": 0.19128006781798648,
+   "5": 0.21711653438709286,
+   "6": 0.22706145917152565,
+   "7": 0.32788290682845905,
+   "8": 0.3101518285889093,
+   "9": 0.21873519346332487,
+   "10": 0.21669497452520647,
+   "11": 0.19854594899724684,
+   "12": 0.2983972295694551
+  }
+ },
+ "literal_40_days": {
+  "B2_StSwithin_G|P1_EWP": {
+   "wet_on_day_years": 50,
+   "years_ge36_wet": 0,
+   "max_wet_days": 33.0,
+   "mean_wet_days": 21.66
+  },
+  "B2_StSwithin_J|P1_EWP": {
+   "wet_on_day_years": 46,
+   "years_ge36_wet": 0,
+   "max_wet_days": 30.0,
+   "mean_wet_days": 21.08695652173913
+  },
+  "B3_Medardus_G|P1_EWP": {
+   "wet_on_day_years": 47,
+   "years_ge36_wet": 1,
+   "max_wet_days": 37.0,
+   "mean_wet_days": 19.5531914893617
+  },
+  "B3_Medardus_J|P1_EWP": {
+   "wet_on_day_years": 43,
+   "years_ge36_wet": 2,
+   "max_wet_days": 36.0,
+   "mean_wet_days": 20.976744186046513
+  },
+  "B2_StSwithin_G|P2_Klementinum": {
+   "wet_on_day_years": 62,
+   "years_ge36_wet": 0,
+   "max_wet_days": 19.0,
+   "mean_wet_days": 12.03225806451613
+  },
+  "B2_StSwithin_J|P2_Klementinum": {
+   "wet_on_day_years": 53,
+   "years_ge36_wet": 0,
+   "max_wet_days": 18.0,
+   "mean_wet_days": 11.0
+  },
+  "B3_Medardus_G|P2_Klementinum": {
+   "wet_on_day_years": 65,
+   "years_ge36_wet": 0,
+   "max_wet_days": 22.0,
+   "mean_wet_days": 12.723076923076922
+  },
+  "B3_Medardus_J|P2_Klementinum": {
+   "wet_on_day_years": 67,
+   "years_ge36_wet": 0,
+   "max_wet_days": 21.0,
+   "mean_wet_days": 12.35820895522388
+  },
+  "B2_StSwithin_G|P3_Stockholm": {
+   "wet_on_day_years": 36,
+   "years_ge36_wet": 0,
+   "max_wet_days": 21.0,
+   "mean_wet_days": 12.833333333333334
+  },
+  "B2_StSwithin_J|P3_Stockholm": {
+   "wet_on_day_years": 50,
+   "years_ge36_wet": 0,
+   "max_wet_days": 24.0,
+   "mean_wet_days": 12.78
+  },
+  "B3_Medardus_G|P3_Stockholm": {
+   "wet_on_day_years": 36,
+   "years_ge36_wet": 0,
+   "max_wet_days": 19.0,
+   "mean_wet_days": 11.472222222222221
+  },
+  "B3_Medardus_J|P3_Stockholm": {
+   "wet_on_day_years": 44,
+   "years_ge36_wet": 0,
+   "max_wet_days": 22.0,
+   "mean_wet_days": 12.636363636363637
+  },
+  "B2_StSwithin_G|P4_Milan": {
+   "wet_on_day_years": 28,
+   "years_ge36_wet": 0,
+   "max_wet_days": 12.0,
+   "mean_wet_days": 7.285714285714286
+  },
+  "B2_StSwithin_J|P4_Milan": {
+   "wet_on_day_years": 28,
+   "years_ge36_wet": 0,
+   "max_wet_days": 15.0,
+   "mean_wet_days": 8.214285714285714
+  },
+  "B3_Medardus_G|P4_Milan": {
+   "wet_on_day_years": 36,
+   "years_ge36_wet": 0,
+   "max_wet_days": 16.0,
+   "mean_wet_days": 9.444444444444445
+  },
+  "B3_Medardus_J|P4_Milan": {
+   "wet_on_day_years": 36,
+   "years_ge36_wet": 0,
+   "max_wet_days": 15.0,
+   "mean_wet_days": 8.36111111111111
+  },
+  "B2_StSwithin_G|P5_Uppsala": {
+   "wet_on_day_years": 47,
+   "years_ge36_wet": 0,
+   "max_wet_days": 22.0,
+   "mean_wet_days": 13.787234042553191
+  },
+  "B2_StSwithin_J|P5_Uppsala": {
+   "wet_on_day_years": 67,
+   "years_ge36_wet": 0,
+   "max_wet_days": 22.0,
+   "mean_wet_days": 12.567164179104477
+  },
+  "B3_Medardus_G|P5_Uppsala": {
+   "wet_on_day_years": 45,
+   "years_ge36_wet": 0,
+   "max_wet_days": 22.0,
+   "mean_wet_days": 12.355555555555556
+  },
+  "B3_Medardus_J|P5_Uppsala": {
+   "wet_on_day_years": 53,
+   "years_ge36_wet": 0,
+   "max_wet_days": 20.0,
+   "mean_wet_days": 11.11320754716981
+  }
+ },
+ "ice_saints_per_series": {
+  "T1_HadCET": {
+   "G_cold_contrast_C": -0.08174503410471651,
+   "J_cold_contrast_C": -0.030412570925491853,
+   "hit_G": 0.5078740157480315,
+   "n": 254
+  },
+  "T2_Klementinum": {
+   "G_cold_contrast_C": 0.043020926297925914,
+   "J_cold_contrast_C": 0.10645707753142526,
+   "hit_G": 0.46586345381526106,
+   "n": 249
+  },
+  "T3_Stockholm": {
+   "G_cold_contrast_C": 0.09976424386836664,
+   "J_cold_contrast_C": -0.07723990634310517,
+   "hit_G": 0.5111111111111111,
+   "n": 270
+  },
+  "T4_Milan": {
+   "G_cold_contrast_C": -0.12234170744039843,
+   "J_cold_contrast_C": -0.056931258286114284,
+   "hit_G": 0.47843137254901963,
+   "n": 255
+  },
+  "T5_Uppsala": {
+   "G_cold_contrast_C": -0.14959576957920617,
+   "J_cold_contrast_C": -0.12387328852082985,
+   "hit_G": 0.46774193548387094,
+   "n": 186
+  }
+ }
+}

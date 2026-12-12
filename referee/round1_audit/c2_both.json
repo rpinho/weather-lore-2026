@@ -1,0 +1,91 @@
+{
+ "gauss": {
+  "fp05": {
+   "A1_IceSaints_G": 0.05,
+   "A1_IceSaints_J": 0.08333333333333333,
+   "A2_Schafskaelte_G": 0.056666666666666664,
+   "A2_Schafskaelte_J": 0.03666666666666667,
+   "A3_Altweibersommer_G": 0.05,
+   "A3_Altweibersommer_J": 0.04666666666666667,
+   "A4_Weihnachtstauwetter_G": 0.05,
+   "A4_Weihnachtstauwetter_J": 0.02666666666666667,
+   "B1_Siebenschlaefer_G": 0.11333333333333333,
+   "B1_Siebenschlaefer_J": 0.06,
+   "B2_StSwithin_G": 0.02,
+   "B2_StSwithin_J": 0.03,
+   "B3_Medardus_G": 0.02,
+   "B3_Medardus_J": 0.03666666666666667,
+   "C_Buchan_G": 0.03333333333333333,
+   "C_Buchan_J": 0.04
+  },
+  "fp01": {
+   "A1_IceSaints_G": 0.013333333333333334,
+   "A1_IceSaints_J": 0.023333333333333334,
+   "A2_Schafskaelte_G": 0.016666666666666666,
+   "A2_Schafskaelte_J": 0.01,
+   "A3_Altweibersommer_G": 0.006666666666666667,
+   "A3_Altweibersommer_J": 0.016666666666666666,
+   "A4_Weihnachtstauwetter_G": 0.0,
+   "A4_Weihnachtstauwetter_J": 0.0033333333333333335,
+   "B1_Siebenschlaefer_G": 0.03,
+   "B1_Siebenschlaefer_J": 0.01,
+   "B2_StSwithin_G": 0.0,
+   "B2_StSwithin_J": 0.0033333333333333335,
+   "B3_Medardus_G": 0.0,
+   "B3_Medardus_J": 0.006666666666666667,
+   "C_Buchan_G": 0.0033333333333333335,
+   "C_Buchan_J": 0.01
+  },
+  "anyBH": 0.05
+ },
+ "rank": {
+  "fp05": {
+   "A1_IceSaints_G": 0.043333333333333335,
+   "A1_IceSaints_J": 0.08,
+   "A2_Schafskaelte_G": 0.04,
+   "A2_Schafskaelte_J": 0.04,
+   "A3_Altweibersommer_G": 0.05,
+   "A3_Altweibersommer_J": 0.043333333333333335,
+   "A4_Weihnachtstauwetter_G": 0.056666666666666664,
+   "A4_Weihnachtstauwetter_J": 0.03,
+   "B1_Siebenschlaefer_G": 0.10333333333333333,
+   "B1_Siebenschlaefer_J": 0.04666666666666667,
+   "B2_StSwithin_G": 0.013333333333333334,
+   "B2_StSwithin_J": 0.02666666666666667,
+   "B3_Medardus_G": 0.023333333333333334,
+   "B3_Medardus_J": 0.03,
+   "C_Buchan_G": 0.04,
+   "C_Buchan_J": 0.043333333333333335
+  },
+  "fp01": {
+   "A1_IceSaints_G": 0.01,
+   "A1_IceSaints_J": 0.016666666666666666,
+   "A2_Schafskaelte_G": 0.016666666666666666,
+   "A2_Schafskaelte_J": 0.013333333333333334,
+   "A3_Altweibersommer_G": 0.013333333333333334,
+   "A3_Altweibersommer_J": 0.01,
+   "A4_Weihnachtstauwetter_G": 0.0,
+   "A4_Weihnachtstauwetter_J": 0.0033333333333333335,
+   "B1_Siebenschlaefer_G": 0.03,
+   "B1_Siebenschlaefer_J": 0.006666666666666667,
+   "B2_StSwithin_G": 0.0,
+   "B2_StSwithin_J": 0.0033333333333333335,
+   "B3_Medardus_G": 0.0,
+   "B3_Medardus_J": 0.006666666666666667,
+   "C_Buchan_G": 0.006666666666666667,
+   "C_Buchan_J": 0.006666666666666667
+  },
+  "anyBH": 0.09333333333333334
+ },
+ "sdnull_mean": {
+  "A1_IceSaints": 0.5761261408319356,
+  "A2_Schafskaelte": 0.5761261408319356,
+  "A3_Altweibersommer": 0.5748750262314432,
+  "A4_Weihnachtstauwetter": 0.5759183629094212,
+  "B1_Siebenschlaefer": 0.5236528901661348,
+  "B2_StSwithin": 0.5092879725408415,
+  "B3_Medardus": 0.5092879725408415,
+  "C_Buchan": 0.19927103680507272
+ },
+ "nsim": 300
+}

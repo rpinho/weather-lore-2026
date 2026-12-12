@@ -1,0 +1,66 @@
+Working-repository history (local git; timestamps self-asserted). FREEZE.txt was committed at fcd045a, before any outcome data were opened.
+
+fcd045a 2026-12-12T13:04:35-05:00 FREEZE: sayings, Julian shifts, calendar-shift null, BH family, controls, bars (before data)
+
+ .gitignore                         |     5 +
+ FREEZE.txt                         |   193 +
+ PRIOR_ART.md                       |    14 +
+ data/meta/ECA_blend_station_rr.txt | 18652 +++++++++++++++++++++++++++++++++++
+ data/meta/ECA_blend_station_tg.txt | 11001 +++++++++++++++++++++
+ 5 files changed, 29865 insertions(+)
+a95fcdb 2026-12-12T13:17:55-05:00 Controls C1-C3 before primary results; D1 calendar-shift null fixed on synthetic data (rank tail anti-conservative)
+
+ DEVIATIONS.md                       |  26 ++++
+ results/controls.json               | 158 ++++++++++++++++++++
+ results/controls.log                | 175 ++++++++++++++++++++++
+ results/controls_rank_null_200.json | 139 ++++++++++++++++++
+ results/controls_rank_null_200.log  | 116 +++++++++++++++
+ src/family.py                       | 110 ++++++++++++++
+ src/load.py                         |  63 ++++++++
+ src/lore.py                         | 279 ++++++++++++++++++++++++++++++++++++
+ src/run_controls.py                 |  83 +++++++++++
+ src/synth.py                        | 125 ++++++++++++++++
+ 10 files changed, 1274 insertions(+)
+a70d1ec 2026-12-12T13:20:46-05:00 Primary and secondary results, figure, README (pre-referee)
+
+ README.md                 |   87 +
+ README.md.cuts            |    6 +
+ data/fetch.log            |    1 +
+ figures/lore_calendar.png |  Bin 0 -> 460772 bytes
+ figures/lore_calendar.svg | 6605 +++++++++++++++++++++++++++++++++++++++++++++
+ requirements.txt          |    4 +
+ results/primary.csv       |   17 +
+ results/primary.json      | 3787 ++++++++++++++++++++++++++
+ results/primary.log       |   46 +
+ results/secondary.json    | 1292 +++++++++
+ results/secondary.log     |   17 +
+ src/fetch_data.sh         |   12 +
+ src/make_figure.py        |   56 +
+ src/run_primary.py        |   68 +
+ src/run_secondary.py      |   98 +
+ 15 files changed, 12096 insertions(+)
+d8e8f3e 2026-12-12T13:21:04-05:00 Keep a drafting-notes file local (removed before release)
+
+ .gitignore     | 3 +++
+ README.md.cuts | 6 ------
+ 2 files changed, 3 insertions(+), 6 deletions(-)
+a9cb1a3 2026-12-12T14:03:46-05:00 Referee R1 (ACCEPT_WITH_EDITS) edits: C2b restated (D4), verdict-level power, home series, twist power, prior art, provenance, licences
+
+ DEVIATIONS.md                        |  19 ++
+ LICENSE                              |  24 ++
+ LICENSE-CC-BY-4.0                    | 396 ++++++++++++++++++++++++++++++
+ PRIOR_ART.md                         |  33 +--
+ README.md                            |  37 +--
+ data/PROVENANCE.md                   |  29 +++
+ referee/round1.md                    | 215 +++++++++++++++++
+ referee/round1_audit/c2_both.json    |  91 +++++++
+ referee/round1_audit/c2_both.py      |  30 +++
+ referee/round1_audit/checks3.py      |  27 +++
+ referee/round1_audit/cmp_curves.py   |  12 +
+ referee/round1_audit/data_qc.py      |  26 ++
+ referee/round1_audit/data_qc2.py     |  17 ++
+ referee/round1_audit/power_real.json | 146 +++++++++++
+ referee/round1_audit/power_real.py   |  29 +++
+ referee/round1_audit/reimpl.json     | 456 +++++++++++++++++++++++++++++++++++
+ referee/round1_audit/reimpl.py       | 157 ++++++++++++
+ 17 files changed, 1716 insertions(+), 28 deletions(-)

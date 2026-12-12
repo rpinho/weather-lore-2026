@@ -1,0 +1,193 @@
+FREEZE — weather_lore_1212
+Pre-registration, written 2026-12-12 before any outcome data were opened.
+Station metadata (ECA&D station lists) were read to pick station IDs. The raw data
+files were downloading while this was written and had not been opened.
+
+QUESTION
+Do centuries-old European weather sayings hold up on 100–250 years of daily
+records? And if a saying was anchored to a feast day under the Julian calendar,
+does its signal sit 10–11 days later on today's (Gregorian) calendar?
+
+======================================================================
+1. DATA (all public, no login)
+======================================================================
+Temperature, daily mean (TG):
+  T1 HadCET daily mean, 1772–2025, Met Office Hadley Centre (OGL).
+     https://www.metoffice.gov.uk/hadobs/hadcet/data/meantemp_daily_totals.txt
+  T2 Praha-Klementinum, ECA&D blended, STAID 27.
+  T3 Stockholm, ECA&D blended, STAID 10.
+  T4 Milan, ECA&D blended, STAID 173.
+  T5 Uppsala, ECA&D blended, STAID 426 (SECONDARY: replication of Stockholm,
+     70 km away; not in pooled statistics). Uppsala used from 1753-03-01 only,
+     since Sweden used the Julian/Swedish calendar before that.
+  ECA&D files: ECA_blend_tg.zip, ECA_blend_rr.zip from
+     https://knmi-ecad-assets-prd.s3.amazonaws.com/download/
+     ECA&D quality flag: only Q=0 values used. Units 0.1 °C / 0.1 mm.
+Precipitation, daily (RR):
+  P1 HadEWP daily (England & Wales precipitation), 1931–2025.
+     https://www.metoffice.gov.uk/hadobs/hadukp/data/daily/HadEWP_daily_totals.txt
+  P2 Praha-Klementinum RR (STAID 27), P3 Stockholm RR (10), P4 Milan RR (173):
+     whatever span ECA&D holds. P5 Uppsala RR (426): secondary, from 1753-03-01.
+Period: every complete year up to and including 2025. 2026 excluded.
+Calendar: all series are on the Gregorian calendar over the periods used.
+Day-of-year: 365-day calendar by month-day; 29 February is dropped.
+Windows that cross 31 Dec/1 Jan wrap into the next year (the "year" of a
+window is the year of its first day).
+Year inclusion: a year counts for a test only if every day of the saying window
+is present and at least 80% of the flank/outcome days are present.
+
+======================================================================
+2. ANOMALIES
+======================================================================
+Temperature anomaly a(t) = TG(t) − climatology(doy), where climatology is a
+least-squares fit of a mean plus 3 annual harmonics to the whole series.
+For persistence tests only, the low-frequency trend is also removed: subtract
+the 31-year centred running mean of annual-mean anomalies (shorter at the ends).
+Wet day: RR >= 1.0 mm.
+
+======================================================================
+3. SAYINGS: OPERATIONAL DEFINITIONS AND DATES
+======================================================================
+Julian shift J = the Gregorian–Julian gap when the saying's home region adopted
+the Gregorian calendar: +10 days for Catholic Central Europe (1582–84),
++11 days for Britain (1752). G = the date as the saying is told today.
+
+Type A — temperature singularity (a spell colder or warmer than the days around it)
+  Contrast for year y at window start d (window length w):
+     C_y(d) = mean anomaly over the window − mean anomaly over both flanks,
+     flanks = the 10 days immediately before and the 10 days immediately after.
+  Signed so that positive = what the saying predicts (cold sayings × −1).
+  Station statistic Z_s(d) = mean_y C_y(d) / (sd_y C_y(d) / sqrt(n_y)).
+  Pooled statistic Z(d) = mean of Z_s(d) over T1–T4.
+  Hit rate = share of years with C_y(d) > 0 (mean over T1–T4).
+
+  A1 Ice Saints (Eisheilige; Mamertus–Sophie), COLD.  G 11–15 May. J(+10) 21–25 May.
+  A2 Schafskälte (sheep cold), COLD.                  G 9–13 Jun.  J(+10) 19–23 Jun.
+  A3 Altweibersommer (old wives' summer), WARM.        G 22 Sep–1 Oct. J(+10) 2–11 Oct.
+  A4 Weihnachtstauwetter (Christmas thaw), WARM.       G 24–29 Dec. J(+10) 3–8 Jan.
+
+Type B — persistence ("as the weather on day X, so it stays")
+  B1 Siebenschläfer (Seven Sleepers, 27 Jun), temperature:
+     Predictor P_y = mean detrended anomaly over the 7 days centred on the date
+       (G: 24–30 Jun; J(+10) centred 7 Jul: 4–10 Jul).
+     Outcome O_y = mean detrended anomaly over the 49 days (7 weeks) after the window.
+     Station statistic: Pearson r(P,O) across years → Z_s = atanh(r)·sqrt(n−3).
+     Pooled Z = mean over T1–T4. Hit rate = share of years with sign(P)=sign(O).
+  B2 St Swithin (15 Jul, England), rain: "rain on St Swithin's day, 40 days of rain".
+     G 15 Jul. J(+11) 26 Jul.
+  B3 Medardus (8 Jun, Central Europe), rain: "rain on Medardus, 40 days of rain".
+     G 8 Jun. J(+10) 18 Jun.
+     For B2/B3: predictor = wet day on the date; outcome = number of wet days in
+     the next 40 days. Station statistic = Welch t (wet-on-day years minus dry
+     years). Pooled Z = mean of t over P1–P4 (both B2 and B3 use the same four
+     series; home series are reported separately: EWP for B2; Klementinum and
+     Milan for B3). Hit rate = share of wet-on-day years whose outcome is above
+     that series' median outcome for that date (mean over P1–P4).
+
+Type C — Buchan spells (Buchan 1869, derived from Scottish data; 19th-century
+  Gregorian dates by construction, so no Julian prediction).
+  Cold: 7–14 Feb, 11–14 Apr, 9–14 May, 29 Jun–4 Jul, 6–11 Aug, 6–13 Nov.
+  Warm: 12–15 Jul, 12–15 Aug, 3–14 Dec.
+  Statistic: mean over the 9 spells of the pooled Type-A Z (signed).
+  Hit rate: mean over spells of the Type-A hit rate.
+
+======================================================================
+4. TEST: CALENDAR-SHIFT NULL
+======================================================================
+The question each test asks: is the saying's date special compared with the
+rest of the calendar? Compute the identical statistic Z(d') for every start day
+d' of the year (all 365). The null set is every d' with 16 <= |d' − d| (circular)
+<= 182, i.e. dates more than 15 days away, so overlapping windows of the same
+feature do not count against it.
+  p = (1 + #{d' in null set : Z(d') >= Z(d)}) / (1 + size of null set). One-sided.
+For Buchan (C), all 9 spells are shifted together by offset k, with
+16 <= |k| <= 182, and the same rank p is taken.
+The persistence statistic depends on season (winter persistence may be higher);
+the whole-year null is still the frozen primary test because the saying claims
+the date is special. A same-season null (16 <= |d'−d| <= 75) is SECONDARY.
+
+Separately (not the primary test, used for control C1): for B1, "persistence
+exists" = one-sided permutation test of r > 0 (10,000 permutations of years).
+
+======================================================================
+5. MULTIPLE TESTING
+======================================================================
+Primary family = 15 tests: A1–A4 × {G,J} (8), B1–B3 × {G,J} (6), C (G) (1).
+Benjamini–Hochberg at q = 0.05 over these 15 p-values. Holm also reported.
+Buchan J (+11) is a negative control outside the family.
+
+======================================================================
+6. PASS/FAIL BARS AND VERDICTS
+======================================================================
+Per saying and calendar version:
+  HOLDS              BH q < 0.05 in the predicted direction AND hit rate >= 0.60.
+  REAL BUT WEAK      BH q < 0.05 AND hit rate < 0.60.
+  NOT SUPPORTED      otherwise.
+A saying HOLDS overall if either version HOLDS; the version(s) are reported.
+Headline count X = number of the 8 sayings (A1–A4, B1–B3, C) that HOLD.
+
+Julian twist (feast-anchored sayings only: A1 Ice Saints, A4 Christmas thaw,
+B1 Siebenschläfer, B2 St Swithin, B3 Medardus; A2 and A3 are not tied to a
+feast day and are left out):
+  D_s = Z_J − Z_G for each of the 5. Exact sign-flip test (32 patterns),
+  one-sided, mean D > 0.
+  CONFIRMED     sign-flip p < 0.05 AND at least one of the 5 is q < 0.05 in J but not in G.
+  SUGGESTIVE    exactly one of those two conditions.
+  NOT SUPPORTED neither.
+  Descriptive: pooled Z as a function of offset −10…+20 days for each of the 5,
+  with the argmax offset.
+Negative control: Buchan J (+11) should not be significant (p >= 0.05).
+
+======================================================================
+7. CONTROLS (run and committed before the primary results)
+======================================================================
+C1 Positive control: Siebenschläfer persistence exists (B1, J version, temperature).
+   PASS if r > 0 in >= 3 of T1–T4 AND Stouffer-combined one-sided permutation
+   p < 0.01. If C1 fails, stop and look for a bug before any primary result.
+C2 Synthetic null (Godfrey et al. 2002 showed random series make false
+   "singularities"). 200 synthetic sets of 4 stations: each station's
+   3-harmonic climatology, AR(1) anomalies with a 3-harmonic seasonal sd and
+   lag-1 coefficient fitted to its real counterpart, contemporaneous innovation
+   correlation from the real overlap, same years as the real series. Rain: a
+   first-order two-state Markov chain per series with 3-harmonic seasonal
+   transition probabilities fitted to the real series, same years.
+   No features are planted.
+   C2a (report): naive method rate. Find the single most extreme 5-day
+     window-vs-flanks contrast in the pooled climatology and test it with a plain
+     one-sample t-test at 0.05 as if it had been pre-specified. Report the share
+     of synthetic sets where this "finds" a significant singularity.
+   C2b (PASS/FAIL): the frozen test applied to all 15 primary definitions plus
+     Buchan J. PASS if the false-positive rate at p < 0.05 is within
+     [0.02, 0.09] for every definition (binomial band for n = 200) and the
+     share of synthetic sets with any BH discovery in the family is <= 0.08.
+C3 Power (injection): add −0.5 °C to every year's Ice Saints G window in the
+   synthetic temperature sets. PASS if p < 0.05 in >= 80% of sets. Also report
+   −1.0 °C in a random 50% of years (descriptive).
+If C2b fails, the null is fixed on synthetic data only, logged in DEVIATIONS.md,
+before any real primary result is computed.
+
+======================================================================
+8. SECONDARY (descriptive, never used for verdicts)
+======================================================================
+Per-series results; Uppsala vs Stockholm; periods pre-1900, 1900–1960,
+1961–2025; shifts +8…+13; flanks 7 and 15 days; wet threshold 0.1 mm;
+same-season null for B1–B3; literal St Swithin (wet on >= 36 of the 40 days).
+
+======================================================================
+9. WRITTEN EXPECTATIONS (for scoring, not used in tests)
+======================================================================
+E1 Ice Saints G: NOT SUPPORTED (MeteoSwiss/meteoblue find it weak).
+E2 Schafskälte: HOLDS or REAL BUT WEAK (onset of the European summer monsoon).
+E3 Altweibersommer: REAL BUT WEAK at most.
+E4 Christmas thaw: REAL BUT WEAK at most.
+E5 Siebenschläfer: persistence exists (C1) but the date is NOT special.
+E6 St Swithin: NOT SUPPORTED.  E7 Medardus: NOT SUPPORTED.
+E8 Buchan: NOT SUPPORTED.
+E9 Julian twist: NOT SUPPORTED overall.
+
+======================================================================
+10. WHAT CAN BE SAID
+======================================================================
+Only verdict categories from §6, with effect sizes (°C, hit rates, wet-day
+counts) and their p/q values. No claim about causes. Any change after this
+file is committed goes in DEVIATIONS.md with the reason and the date.

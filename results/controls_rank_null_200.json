@@ -1,0 +1,139 @@
+{
+ "series": {
+  "T1_HadCET": [
+   1772,
+   2025
+  ],
+  "T2_Klementinum": [
+   1775,
+   2025
+  ],
+  "T3_Stockholm": [
+   1756,
+   2025
+  ],
+  "T4_Milan": [
+   1763,
+   2017
+  ],
+  "P1_EWP": [
+   1931,
+   2025
+  ],
+  "P2_Klementinum": [
+   1804,
+   2025
+  ],
+  "P3_Stockholm": [
+   1859,
+   2025
+  ],
+  "P4_Milan": [
+   1858,
+   2008
+  ]
+ },
+ "C1": {
+  "J": {
+   "per_station": {
+    "T1_HadCET": {
+     "r": 0.37751518730572453,
+     "p_perm": 9.999000099990002e-05,
+     "n": 254,
+     "hit": 0.6023622047244095
+    },
+    "T2_Klementinum": {
+     "r": 0.21337744882016932,
+     "p_perm": 0.0004999500049995,
+     "n": 251,
+     "hit": 0.5936254980079682
+    },
+    "T3_Stockholm": {
+     "r": 0.39326409126379536,
+     "p_perm": 9.999000099990002e-05,
+     "n": 270,
+     "hit": 0.6666666666666666
+    },
+    "T4_Milan": {
+     "r": 0.2919359826304028,
+     "p_perm": 9.999000099990002e-05,
+     "n": 255,
+     "hit": 0.6
+    }
+   },
+   "stouffer_p": 2.526984924926858e-13,
+   "n_positive": 4
+  },
+  "G": {
+   "per_station": {
+    "T1_HadCET": {
+     "r": 0.2665258849022001,
+     "p_perm": 9.999000099990002e-05,
+     "n": 254,
+     "hit": 0.5669291338582677
+    },
+    "T2_Klementinum": {
+     "r": 0.22642126899310142,
+     "p_perm": 0.00019998000199980003,
+     "n": 251,
+     "hit": 0.5537848605577689
+    },
+    "T3_Stockholm": {
+     "r": 0.2802091450585787,
+     "p_perm": 9.999000099990002e-05,
+     "n": 270,
+     "hit": 0.6148148148148148
+    },
+    "T4_Milan": {
+     "r": 0.3295524903854589,
+     "p_perm": 9.999000099990002e-05,
+     "n": 255,
+     "hit": 0.5882352941176471
+    }
+   },
+   "stouffer_p": 1.0013352687773719e-13,
+   "n_positive": 4
+  },
+  "PASS": true
+ },
+ "C2": {
+  "nsim": 200,
+  "fp_rate": {
+   "A1_IceSaints_G": 0.055,
+   "A1_IceSaints_J": 0.045,
+   "A2_Schafskaelte_G": 0.05,
+   "A2_Schafskaelte_J": 0.04,
+   "A3_Altweibersommer_G": 0.06,
+   "A3_Altweibersommer_J": 0.04,
+   "A4_Weihnachtstauwetter_G": 0.015,
+   "A4_Weihnachtstauwetter_J": 0.065,
+   "B1_Siebenschlaefer_G": 0.115,
+   "B1_Siebenschlaefer_J": 0.08,
+   "B2_StSwithin_G": 0.03,
+   "B2_StSwithin_J": 0.02,
+   "B3_Medardus_G": 0.055,
+   "B3_Medardus_J": 0.01,
+   "C_Buchan_G": 0.06,
+   "C_Buchan_J": 0.045
+  },
+  "any_BH_share": 0.135,
+  "naive_rate": {
+   "T1_HadCET": 0.95,
+   "T2_Klementinum": 0.95,
+   "T3_Stockholm": 0.925,
+   "T4_Milan": 0.98
+  },
+  "PASS": false,
+  "ar1_phi": {
+   "T1_HadCET": 0.7720042256166175,
+   "T2_Klementinum": 0.8122405955565064,
+   "T3_Stockholm": 0.7948646855021154,
+   "T4_Milan": 0.8321275122350364
+  }
+ },
+ "C3": {
+  "power_minus0p5_all_years": 1.0,
+  "power_minus1p0_half_years": 1.0,
+  "PASS": true
+ }
+}
